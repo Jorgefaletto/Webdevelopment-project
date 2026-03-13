@@ -1,0 +1,36 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+    <!-- Mobile device configuration -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title -->
+    <title>Document</title>
+    <!-- Link to stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+        <!-- Main title -->
+        <h1 id="mainTitle" tabindex="0" aria-label="Main title: My First Project">My First Project</h1>
+        <!-- Project description -->
+        <p id="projectDesc" aria-label="Project description">This is my first project using HTML, JavaScript, and CSS.</p>
+        <!-- Example image with alt tag for accessibility -->
+        <img src="logo.png" alt="Project logo" aria-label="Project logo" style="max-width:150px;" />
+        <!-- Button that redirects to another page -->
+        <button id="myButton" aria-label="Click to go to the form page">Click Me</button>
+        <!-- Script to handle button click event -->
+        <script>
+            // Gets the button element by its id
+            const btn = document.getElementById('myButton');
+            // Adds a listener to redirect on click
+            btn.addEventListener('click', function() {
+                window.location.href = 'form.html'; // Redirects to form.html
+            });
+        </script>
+        <!-- Includes an external JavaScript file -->
+        <script src="script.js"></script>
+</body>
+</html>
